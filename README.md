@@ -1,8 +1,8 @@
-# TCPie
+# Pulse
 
 > **a basic TCP server that handles multiple concurrent connections**
 
-![tcpie](public/tcpie.png)
+![Pulse](public/Pulse.png)
 
 High-performant TCP server built from scratch in Go that handles concurrent connections using a worker pool pattern with buffered channels. The server accepts TCP connections, applies token bucket rate limiting to control request throughput, and distributes incoming jobs to a pool of worker goroutines for parallel processing. Each worker reads HTTP requests, processes them, and sends responses back through the connection before closing it. 
 Prometheus metrics are exposed on a separate HTTP endpoint to monitor request counts, rate limiting events, and server performance in real-time.
