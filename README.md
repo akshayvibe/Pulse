@@ -13,7 +13,7 @@ If you like this pls give a star to repo.
 ## Project Structure
 
 ```
-tcpie/
+Pulse/
 ├── cmd/
 │   └── main.go              # Application entry point
 ├── internals/
